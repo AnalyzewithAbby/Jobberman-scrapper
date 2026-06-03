@@ -75,8 +75,7 @@ df.head()
 jobberman-scraper/
 │
 ├── scraper.py
-├── README.md
-└── requirements.txt
+└── README.md
 ```
 
 ## Learning Outcomes
